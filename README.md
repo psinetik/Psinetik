@@ -11,6 +11,7 @@ ___
 [<img src="telegra.png" width=50px height=50px>](https://telegra.ph/Anketa-igroka-geroya-04-23)
 [<img src="telegra.png" width=50px height=50px>](https://telegra.ph/Charta-alba-07-14)
 [<img src="telegra.png" width=50px height=50px>](https://telegra.ph/Anketa-Igroka-Geroya-08-18)
+[<img src="telegra.png" width=50px height=50px>](https://graph.org/ONO-07-04)
 
 <!---
 https://t.me/MoneyEnergyRu  
