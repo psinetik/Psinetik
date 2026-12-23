@@ -12,6 +12,8 @@ ___
 [<img src="telegra.png" width=50px height=50px>](https://telegra.ph/Charta-alba-07-14)
 [<img src="telegra.png" width=50px height=50px>](https://telegra.ph/Anketa-Igroka-Geroya-08-18)
 [<img src="telegra.png" width=50px height=50px>](https://graph.org/ONO-07-04)
+<img width="1448" height="1086" alt="Киберпанк‑юбилей ME_ 10 лет" src="https://github.com/user-attachments/assets/8901b463-40a0-4ab9-ad53-6701e5a262a1" />
+
 
 <!---
 https://t.me/MoneyEnergyRu  
